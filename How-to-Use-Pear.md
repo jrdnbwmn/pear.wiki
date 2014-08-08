@@ -19,7 +19,7 @@ This is where you'll do most of the actual development work. The changes you mak
 
 - `html`: Any HTML files you're working on for your project.
 - `scss`: Further divided according to Pear's design system/OOCSS – `blocks`, `components`, `elements`, and `skins`. Also includes a `utilities` folder (tools for helping with coding) and an `extensions` folder where the Sass for Pear's extensions (Sink and Cobbler) are placed.
-- `js`: Your main Javascript file and a folder named `vendor` for any outside Javascript plugins
+- `js`: Your main Javascript files and a folder named `vendor` for any outside Javascript plugins
 - `images`: All the images for your project, divided into raster and vector so that Gulp knows what to do with each one.
 
 ### dist Directory
