@@ -11,7 +11,7 @@ The following things in the root folder provide information or are important for
 
 Once you take out those things, you have the `dist` and `src` directories, as well as these files:
 
-- gulpfile.js and package.json, which are part of the [Gulp](http://gulpjs.com/) template. Run `npm install` in the command line to download the `node_modules` folder and get started using Gulp to process HTML, Sass, Javascript, and images and to automatically reload your preview on changes.
+- `gulpfile.js` and `package.json`, which are part of the [Gulp](http://gulpjs.com/) template. Run `npm install` in the command line to download the `node_modules` folder and get started using Gulp to process HTML, Sass, Javascript, and images and to automatically reload your preview on changes.
 - [humans.txt](http://humanstxt.org/) and [robots.txt](http://www.robotstxt.org/) files – templates for those files.
 
 ### src Directory
