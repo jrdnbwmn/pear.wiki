@@ -11,6 +11,7 @@
 
 ### Attribute Order
 Attributes should come in this order for easier reading:
+
 1. class
 2. id, name
 3. data–\*, value
