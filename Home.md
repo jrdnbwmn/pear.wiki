@@ -6,6 +6,7 @@ Welcome to the Pear documentation! These docs have been created just recently an
 - [How to Use Pear](https://github.com/jrdnbwmn/Pear/wiki/How-to-Use-Pear)
 - [Vocabulary](https://github.com/jrdnbwmn/Pear/wiki/Vocabulary)
 - [Mobile–first](https://github.com/jrdnbwmn/Pear/wiki/Mobile-first)
+- [Verical Rhythm](https://github.com/jrdnbwmn/Pear/wiki/Vertical-Rhythm)
 
 ### Code
 - [Code Guidelines](https://github.com/jrdnbwmn/Pear/wiki/Code-Guidelines)
