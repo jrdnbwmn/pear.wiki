@@ -1,4 +1,6 @@
-Why create a vertical rhythm?
+Pear comes with a few tools to help you create a vertical rhythm in your project.
+
+### Why create a vertical rhythm?
 
 - More beautiful, polished layouts.
 - Better readability.
@@ -6,7 +8,8 @@ Why create a vertical rhythm?
 - Easier designing.
 - Drop in and take out objects and not worry about how they look with other items.
 
-Some recommended steps for createing a vertical rhythm:
+### Recommendations
+Here are some steps you could think about using to create your a vertical rhythm:
 
 1. Choose the number of your baseline. A good way to do this is to break down the line height of your base body copy `<p>` element into a smaller size (i.e. the default baseline in Pear is .333rem, which is broken down from the base line height of 1.666rem). You can also experiment to see how things look. Use variables/mixins/placeholders to create multiples of your this number in your Sass so you can easily change things.
 2. Don’t worry about your font sizes or image sizes. They can be set to any number without breaking the rhythm and the heights of fluid images are sometimes unpredictable. The vertical rhythm remains unaffected if the vertical spacing defined by margins and padding remains in line with the baseline.
