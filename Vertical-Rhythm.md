@@ -19,5 +19,5 @@ Here are some steps you could think about using to create your a vertical rhythm
 Other thoughts:
 
 - Keep in mind text is placed in the middle of the line height in CSS, as opposed to “sitting” on the bottom.
-- Use [one–direction margins](http://csswizardry.com/2012/06/single-direction-margin-declarations/). This makes it very easy to find the margins you’re looking for and you can drop in or take out elements and know that they’ll fit to the vertical rhythm because all your spacing is the same everywhere. You may need to break this rule but double and triple check before you do – you almost always won’t have to.
+- Use [single–direction margins](http://csswizardry.com/2012/06/single-direction-margin-declarations/). This makes it very easy to find the margins you’re looking for and you can drop in or take out elements and know that they’ll fit to the vertical rhythm because all your spacing is the same everywhere. You may need to break this rule but double and triple check before you do – you almost always won’t have to.
 - Remember baselines apply to the vertical rhythm but your baseline number can also be applied to horizontal spacing (like left and right margins) for perhaps an even more grid–like feel.
