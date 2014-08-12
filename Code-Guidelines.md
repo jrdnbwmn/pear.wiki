@@ -58,3 +58,7 @@ Write declarations in the following order:
 - Only use shorthand editing when you need to explicitly set all the available values. 
 - Only use nesting when necessary.
 - The more comments, the better. In Sass, use double slashes `//` instead of slash and star `/* */`.
+
+## Javascript
+### Syntax Standards
+- Use real tabs (4 spaces).
