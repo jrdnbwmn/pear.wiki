@@ -1,7 +1,7 @@
 ## CSS/Sass 
 ### Syntax Standards
 #### Rule Sets
-- Real tabs (4 spaces).
+- Use real tabs (4 spaces).
 - Each rule set separated by one blank line.
 - One blank line before nested rule sets.
 - Individual selectors on their own line.
