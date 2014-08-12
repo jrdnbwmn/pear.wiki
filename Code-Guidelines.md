@@ -1,5 +1,5 @@
 ## HTML
-### Syntax Standards and Guidelines
+### Syntax Standards
 - Use real tabs (4 spaces).
 - Nested elements should be indented once.
 - Always use double quotes `"` on everything.
