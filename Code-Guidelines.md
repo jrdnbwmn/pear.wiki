@@ -1,3 +1,5 @@
+Some rules Pear follows.
+
 ## HTML
 ### Syntax Standards
 - Use real tabs (4 spaces).
