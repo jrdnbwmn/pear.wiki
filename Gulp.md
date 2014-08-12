@@ -1,6 +1,6 @@
-Task runners like [Gulp](http://gulpjs.com/) and [Grunt](http://gruntjs.com/) give save the developer a ton of time, provide awesome features that are otherwise hard to get, and ultimately lead to better output. Pear uses Gulp
+Task runners like [Gulp](http://gulpjs.com/) and [Grunt](http://gruntjs.com/) save the developer a ton of time, provide awesome features that are otherwise harder to get, and ultimately lead to better output.
 
-We use Gulp because
+Pear uses Gulp because:
 
 - It's faster.
 - Cleaner, easier, more intuitive code.
