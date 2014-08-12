@@ -7,7 +7,7 @@
 - Don’t omit optional closing tags (`</li>`, `</body>`, etc).
 - Per HTML5 spec, there is no need to specify a `type` when including CSS and Javascript files because `text/css` and `text/javascript` are their respective defaults.
 
-### Attribute Order
+#### Attribute Order
 Attributes should come in this order for easier reading:
 
 1. class
@@ -43,7 +43,7 @@ Attributes should come in this order for easier reading:
 - Don't specify units for zero values (`margin: 0` instead of `margin: 0px`).
 - When using vendor prefixed properties, indent each property so that the declaration's value lines up vertically.
 
-### Declaration Order
+#### Declaration Order
 Write declarations in the following order:
 
 1. **Positioning** (`position`, `top`, `right`, `display`, `float`, `z-index`, etc). Positioning comes first because it can remove an element from the normal flow of the document and override box model styles.
