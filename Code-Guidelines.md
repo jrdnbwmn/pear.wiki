@@ -1,6 +1,6 @@
 ## CSS/Sass 
 ### Syntax Standards
-#### Rule Sets
+##### Rule Sets
 - Real tabs (4 spaces).
 - Each rule set separated by one blank line.
 - One blank line before nested rule sets.
@@ -9,7 +9,7 @@
 - Closing brace on new line.
 - When a rule set contains only one declaration, it's okay to remove line breaks for readability, faster editing, and better error detection. Any rule set with multiple declarations should be split to separate lines.
 
-#### Declaration Blocks
+##### Declaration Blocks
 - One space after `:` for each declaration.
 - Each declaration is on its own line.
 - All declarations end with a semi–colon, including the last one.
