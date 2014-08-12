@@ -17,7 +17,7 @@ Attributes should come in this order for easier reading:
 5. title, alt
 6. aria–\*, role
 
-### Misc Guidelines
+### Guidelines
 - Always include `alt` attributes for images.
 - Whenever possible, avoid superfluous parent elements.
 
@@ -53,7 +53,7 @@ Write declarations in the following order:
 5. **Misc** (`opacity`, `cursor`, etc).
 6. **Nested rule sets**.
 
-### Misc Guidelines
+### Guidelines
 - Place media queries in their respective selector rule sets (which is possible with Sass). Don't bundle them all in a separate stylesheet or at the end of the document.
 - Only use shorthand editing when you need to explicitly set all the available values. 
 - Only use nesting when necessary.
