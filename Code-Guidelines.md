@@ -3,11 +3,9 @@
 - Use real tabs (4 spaces).
 - Nested elements should be indented once.
 - Always use double quotes `"` on everything.
-- Always include `alt` attributes for images.
 - Don't include a trailing slash in self-closing elements—the [HTML5 spec](http://dev.w3.org/html5/spec-author-view/syntax.html#syntax-start-tag) says they're optional.
 - Don’t omit optional closing tags (`</li>`, `</body>`, etc).
 - Per HTML5 spec, there is no need to specify a `type` when including CSS and Javascript files because `text/css` and `text/javascript` are their respective defaults.
-- Whenever possible, avoid superfluous parent elements.
 
 ### Attribute Order
 Attributes should come in this order for easier reading:
@@ -18,6 +16,10 @@ Attributes should come in this order for easier reading:
 4. src, for, type, href
 5. title, alt
 6. aria–\*, role
+
+### Misc Guidelines
+- Always include `alt` attributes for images.
+- Whenever possible, avoid superfluous parent elements.
 
 ## CSS/Sass 
 ### Syntax Standards
