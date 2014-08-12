@@ -10,5 +10,5 @@ Welcome to the Pear documentation! These docs have been created just recently an
 
 ### Code
 - [Code Guidelines](https://github.com/jrdnbwmn/Pear/wiki/Code-Guidelines)
-- [Rem's](https://github.com/jrdnbwmn/Pear/wiki/Rem's)
+- [Rems](https://github.com/jrdnbwmn/Pear/wiki/Rems)
 - [Gulp](https://github.com/jrdnbwmn/Pear/wiki/Gulp)
