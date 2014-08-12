@@ -6,7 +6,7 @@
 - Always include `alt` attributes for images.
 - Don't include a trailing slash in self-closing elements—the [HTML5 spec](http://dev.w3.org/html5/spec-author-view/syntax.html#syntax-start-tag) says they're optional.
 - Don’t omit optional closing tags (`</li>`, `</body>`, etc).
-- Per HTML5 spec, there is no need to specify a type when including CSS and Javascript files because `text/css` and `text/javascript` are their respective defaults (just `<script src="main.js"></script>`).
+- Per HTML5 spec, there is no need to specify a `type` when including CSS and Javascript files because `text/css` and `text/javascript` are their respective defaults.
 - Whenever possible, avoid superfluous parent elements.
 
 ### Attribute Order
