@@ -2,7 +2,7 @@ Some rules Pear follows.
 
 ## HTML
 ### Syntax Standards
-- Use real tabs (4 spaces).
+- Use soft tabs (4 spaces).
 - Nested elements should be indented once.
 - Always use double quotes `"` on everything.
 - Don't include a trailing slash in self-closing elements—the [HTML5 spec](http://dev.w3.org/html5/spec-author-view/syntax.html#syntax-start-tag) says they're optional.
@@ -26,7 +26,7 @@ Attributes should come in this order for easier reading:
 ## CSS/Sass 
 ### Syntax Standards
 #### Rule Sets
-- Use real tabs (4 spaces).
+- Use soft tabs (4 spaces).
 - Each rule set separated by one blank line.
 - One blank line before nested rule sets.
 - Individual selectors on their own line.
@@ -63,4 +63,4 @@ Write declarations in the following order:
 
 ## Javascript
 ### Syntax Standards
-- Use real tabs (4 spaces).
+- Use soft tabs (4 spaces).
