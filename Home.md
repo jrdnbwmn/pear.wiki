@@ -1,3 +1,5 @@
+# Note: these wikis are outdated and will most likely be updated soon
+
 ## About
 Welcome to the Pear documentation! These docs have been created just recently and aren't anywhere near finished, but at least it's a start! Information will be gradually added here over the next few weeks.
 
